@@ -1,0 +1,13 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Separator Component it should render correctly 1`] = `
+<View
+  style={
+    {
+      "borderColor": "#444",
+      "borderStyle": "dashed",
+      "borderWidth": 0.5,
+    }
+  }
+/>
+`;

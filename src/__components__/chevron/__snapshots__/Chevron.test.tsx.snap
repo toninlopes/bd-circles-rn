@@ -1,0 +1,54 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Chevron Component it should render correctly 1`] = `
+<View
+  style={
+    {
+      "alignContent": "space-between",
+      "alignItems": "center",
+      "height": 60,
+      "justifyContent": "center",
+      "width": 24,
+    }
+  }
+>
+  <View
+    style={
+      {
+        "backgroundColor": "transparent",
+        "borderStyle": "solid",
+        "borderTopColor": "#333",
+        "borderTopWidth": 2,
+        "height": 0,
+        "marginBottom": 7,
+        "position": "absolute",
+        "transform": [
+          {
+            "rotate": "45deg",
+          },
+        ],
+        "width": 12,
+      }
+    }
+  />
+  <View
+    style={
+      {
+        "backgroundColor": "transparent",
+        "borderStyle": "solid",
+        "borderTopColor": "#333",
+        "borderTopWidth": 2,
+        "height": 0,
+        "marginTop": 7,
+        "position": "absolute",
+        "transform": [
+          {
+            "rotate": "-45deg",
+          },
+        ],
+        "width": 12,
+      }
+    }
+  />
+</View>
+`;

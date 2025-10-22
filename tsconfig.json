@@ -1,5 +1,16 @@
 {
   "extends": "@react-native/typescript-config",
+  "compilerOptions": {
+    "types": [
+      "react-native",
+      "jest",
+      "@types/jest",
+      "@types/node"
+    ],
+    "strict": true,
+    "strictNullChecks": true,
+    "moduleResolution": "bundler",
+  },
   "include": ["**/*.ts", "**/*.tsx"],
   "exclude": ["**/node_modules", "**/Pods"]
 }
