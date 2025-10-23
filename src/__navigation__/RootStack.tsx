@@ -1,9 +1,9 @@
-// In App.js in a new project
-
 import * as React from 'react';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
-import { StatusBar, View } from 'react-native';
+import { StatusBar } from 'react-native';
 import { screenStyles, barStyle } from './styles';
+import Posts from '../screen/posts/Posts';
+import PostDetails from '../screen/postDetails/PostDetails';
 
 const Stack = createNativeStackNavigator();
 
@@ -15,8 +15,8 @@ export const RootStack = () => {
       <Stack.Navigator screenOptions={{
         ...screenStyles,
       }}>
-        <Stack.Screen name="Home" component={View} />
-        <Stack.Screen name="PostDetail" component={View} />
+        <Stack.Screen name="Home" component={Posts} />
+        <Stack.Screen name="PostDetails" component={PostDetails} />
       </Stack.Navigator>
     </>
   );

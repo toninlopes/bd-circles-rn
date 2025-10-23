@@ -6,7 +6,7 @@ exports[`RootStack renders correctly 1`] = `
     Home
   </Text>
   <Text>
-    PostDetail
+    PostDetails
   </Text>
 </View>
 `;

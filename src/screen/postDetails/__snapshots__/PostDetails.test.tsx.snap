@@ -1,0 +1,80 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PostDetails it should render an error message if fetching post details fails. 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#fff",
+      "flex": 1,
+      "paddingHorizontal": 16,
+    }
+  }
+>
+  <Text
+    style={
+      {
+        "color": "red",
+        "fontSize": 16,
+        "fontWeight": "bold",
+        "lineHeight": 24,
+        "marginVertical": 12,
+      }
+    }
+  >
+    Internal Server Error
+  </Text>
+</View>
+`;
+
+exports[`PostDetails it should render the Activity Indicator while loading post details. 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#fff",
+      "flex": 1,
+      "paddingHorizontal": 16,
+    }
+  }
+>
+  <ActivityIndicator
+    size="large"
+    testID="activity-indicator"
+  />
+</View>
+`;
+
+exports[`PostDetails it should render the post details after fetching is complete. 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#fff",
+      "flex": 1,
+      "paddingHorizontal": 16,
+    }
+  }
+>
+  <Text
+    style={
+      {
+        "color": "#000",
+        "fontSize": 24,
+        "fontWeight": "bold",
+        "marginVertical": 12,
+      }
+    }
+  >
+    Post 9
+  </Text>
+  <Text
+    style={
+      {
+        "color": "#000",
+        "fontSize": 16,
+        "lineHeight": 24,
+      }
+    }
+  >
+    Body 9
+  </Text>
+</View>
+`;

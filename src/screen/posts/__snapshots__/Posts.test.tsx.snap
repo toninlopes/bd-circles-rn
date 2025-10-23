@@ -1,0 +1,313 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Posts Screen it should render an Internal Server Error message if fetching posts fails with 500. 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#fff",
+      "flex": 1,
+      "paddingHorizontal": 16,
+    }
+  }
+>
+  <RCTScrollView>
+    <View>
+      <View>
+        <Text
+          style={
+            {
+              "color": "#000",
+              "fontSize": 24,
+              "marginTop": 20,
+              "textAlign": "left",
+            }
+          }
+        >
+          Internal Server Error
+        </Text>
+      </View>
+    </View>
+  </RCTScrollView>
+</View>
+`;
+
+exports[`Posts Screen it should render an empty message if no posts are available. 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#fff",
+      "flex": 1,
+      "paddingHorizontal": 16,
+    }
+  }
+>
+  <RCTScrollView>
+    <View>
+      <View>
+        <Text
+          style={
+            {
+              "color": "#000",
+              "fontSize": 24,
+              "marginTop": 20,
+              "textAlign": "left",
+            }
+          }
+        >
+          No posts available.
+        </Text>
+      </View>
+    </View>
+  </RCTScrollView>
+</View>
+`;
+
+exports[`Posts Screen it should render the Activity Indicator while loading posts. 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#fff",
+      "flex": 1,
+      "paddingHorizontal": 16,
+    }
+  }
+>
+  <RCTScrollView>
+    <View>
+      <ActivityIndicator
+        size="large"
+        testID="activity-indicator"
+      />
+    </View>
+  </RCTScrollView>
+</View>
+`;
+
+exports[`Posts Screen it should render the list of posts after fetching is complete. 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#fff",
+      "flex": 1,
+      "paddingHorizontal": 16,
+    }
+  }
+>
+  <RCTScrollView>
+    <View>
+      <View>
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "alignItems": "center",
+              "flex": 1,
+              "flexDirection": "row",
+              "justifyContent": "center",
+              "minHeight": 60,
+            }
+          }
+          testID="post-item-1"
+        >
+          <Text
+            style={
+              {
+                "color": "#333",
+                "flex": 1,
+                "fontSize": 18,
+                "marginHorizontal": 12,
+              }
+            }
+          >
+            Post 1
+          </Text>
+          <View
+            style={
+              {
+                "alignContent": "space-between",
+                "alignItems": "center",
+                "height": 60,
+                "justifyContent": "center",
+                "width": 24,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "backgroundColor": "transparent",
+                  "borderStyle": "solid",
+                  "borderTopColor": "#333",
+                  "borderTopWidth": 2,
+                  "height": 0,
+                  "marginBottom": 7,
+                  "position": "absolute",
+                  "transform": [
+                    {
+                      "rotate": "45deg",
+                    },
+                  ],
+                  "width": 12,
+                }
+              }
+            />
+            <View
+              style={
+                {
+                  "backgroundColor": "transparent",
+                  "borderStyle": "solid",
+                  "borderTopColor": "#333",
+                  "borderTopWidth": 2,
+                  "height": 0,
+                  "marginTop": 7,
+                  "position": "absolute",
+                  "transform": [
+                    {
+                      "rotate": "-45deg",
+                    },
+                  ],
+                  "width": 12,
+                }
+              }
+            />
+          </View>
+        </View>
+      </View>
+      <View>
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "alignItems": "center",
+              "flex": 1,
+              "flexDirection": "row",
+              "justifyContent": "center",
+              "minHeight": 60,
+            }
+          }
+          testID="post-item-2"
+        >
+          <Text
+            style={
+              {
+                "color": "#333",
+                "flex": 1,
+                "fontSize": 18,
+                "marginHorizontal": 12,
+              }
+            }
+          >
+            Post 2
+          </Text>
+          <View
+            style={
+              {
+                "alignContent": "space-between",
+                "alignItems": "center",
+                "height": 60,
+                "justifyContent": "center",
+                "width": 24,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "backgroundColor": "transparent",
+                  "borderStyle": "solid",
+                  "borderTopColor": "#333",
+                  "borderTopWidth": 2,
+                  "height": 0,
+                  "marginBottom": 7,
+                  "position": "absolute",
+                  "transform": [
+                    {
+                      "rotate": "45deg",
+                    },
+                  ],
+                  "width": 12,
+                }
+              }
+            />
+            <View
+              style={
+                {
+                  "backgroundColor": "transparent",
+                  "borderStyle": "solid",
+                  "borderTopColor": "#333",
+                  "borderTopWidth": 2,
+                  "height": 0,
+                  "marginTop": 7,
+                  "position": "absolute",
+                  "transform": [
+                    {
+                      "rotate": "-45deg",
+                    },
+                  ],
+                  "width": 12,
+                }
+              }
+            />
+          </View>
+        </View>
+      </View>
+    </View>
+  </RCTScrollView>
+</View>
+`;

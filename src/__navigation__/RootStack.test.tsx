@@ -34,7 +34,7 @@ describe('RootStack', () => {
   test('renders Home and PostDetail screens', () => {
     const { getByText } = render(<RootStack />);
     expect(getByText('Home')).toBeTruthy();
-    expect(getByText('PostDetail')).toBeTruthy();
+    expect(getByText('PostDetails')).toBeTruthy();
   });
 
   test('passes screenOptions to Navigator', () => {
